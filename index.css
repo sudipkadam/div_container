@@ -1,0 +1,39 @@
+.main{
+    margin: auto;
+    height: 600px;
+    width: 800px;
+    background-color: pink;
+    padding-top: 1px;
+    
+}
+.main h1{
+    text-align: center;
+    margin: 0;
+    padding: 15px;
+}
+.DIV1,
+.DIV2,
+.DIV3{
+
+    margin :50px auto;
+    height: 100px;
+    width: 25%;
+    margin-bottom: 20px;
+    
+    text-align: center;
+    
+
+}
+.DIV1{
+    background-color: red;
+}
+
+.DIV2{
+    
+    background-color:green;
+}
+.DIV3{
+    background-color: blue;
+    
+}
+
